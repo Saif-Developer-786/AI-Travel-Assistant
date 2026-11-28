@@ -49,8 +49,8 @@ load_dotenv()
 client = genai.Client()
 
 st.set_page_config(
-    page_title="Saif's App",
-    page_icon="✈️",
+    page_title="Saif Travel Hub",
+    page_icon="🚀",
     layout="wide"
 )
 
