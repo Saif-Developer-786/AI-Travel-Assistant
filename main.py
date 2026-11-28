@@ -199,32 +199,32 @@ Budget: {budget}
 Present the answer in simple English using attractive headings and
 short bullet points. Cover these 9 sections:
 
-1. **Trip Overview:** Destination summary, duration and estimated cost.
+**Trip Overview:** Destination summary, duration and estimated cost.
 
-2. **Transportation:** Best route, travel time, approximate fares and
+**Transportation:** Best route, travel time, approximate fares and
 local transport options.
 
-3. **Day-Wise Itinerary:** Morning, afternoon and evening activities
+**Day-Wise Itinerary:** Morning, afternoon and evening activities
 for each day, including attractions and their travel order. Keep it
 brief and realistic.
 
-4. **Attractions & Activities:** Must-visit places, highlights and
+**Attractions & Activities:** Must-visit places, highlights and
 approximate entry fees.
 
-5. **Hotels:** Suitable recommendations with location, prices and
+**Hotels:** Suitable recommendations with location, prices and
 facilities matching the user's preference.
 
-6. **Food & Restaurants:** Local dishes and suitable restaurants
+**Food & Restaurants:** Local dishes and suitable restaurants
 according to the user's food preference.
 
-7. **Budget Breakdown:** Show an INR table for transportation,
+**Budget Breakdown:** Show an INR table for transportation,
 accommodation, food, activities/sightseeing, miscellaneous expenses
 and total cost. Try to stay within the selected budget.
 
-8. **Important Travel Information:** Weather, timings, local transport,
+**Important Travel Information:** Weather, timings, local transport,
 booking advice and useful local information.
 
-9. **Travel Tips & Packing Checklist:** Essential items, safety advice
+**Travel Tips & Packing Checklist:** Essential items, safety advice
 and things to remember.
 
 IMPORTANT:
