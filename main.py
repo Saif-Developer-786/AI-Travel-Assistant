@@ -7,6 +7,8 @@ import base64
 import threading
 import queue
 
+import streamlit as st
+
 image_file = "i2.jpg"
 
 def set_background(image_file):
@@ -47,7 +49,7 @@ load_dotenv()
 client = genai.Client()
 
 st.set_page_config(
-    page_title="✈️TRAVEL ASSISTANCE🌍",
+    page_title="Saif's App",
     page_icon="✈️",
     layout="wide"
 )
